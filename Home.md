@@ -8,6 +8,7 @@ The Trick High Level Architecture (TrickHLA) software supports IEEE-1516: High L
 
 ## Requirements Mapping:
 
+TrickHLA was developed and is maintained in compliance with NASA Software Development directives.  A mapping to those requirements can be found at:
 [Requirements Mapping Matrix](https://github.com/nasa/TrickHLA/wikis/Requirements-Mapping-Matrix)
 
 ## Copyright:
