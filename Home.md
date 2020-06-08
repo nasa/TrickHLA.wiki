@@ -6,6 +6,10 @@ TrickHLA is an IEEE 1516 High Level Architecture (HLA) Simulation Interoperabili
 
 The Trick High Level Architecture (TrickHLA) software supports IEEE-1516: High Level Architecture (HLA) based simulation interoperability with [Trick](https://github.com/nasa/trick/) based simulations. The TrickHLA software abstracts away the details of using HLA, allowing the user to concentrate on the simulation and not worry about having to be an HLA and/or distributed simulation expert. The TrickHLA software is data driven and provides a simple Application Programming Interface (API) making it relatively easy to take an existing [Trick](https://github.com/nasa/trick/) simulation and make it HLA aware (i.e. a distributed simulation).
 
+## Documentation:
+
+We are currently developing a complete set of documentation for TrickHLA.  The top level TrickHLA document can be found at: [TrickHLA top level document](https://github.com/nasa/TrickHLA/blob/master/docs/TrickHLA/TrickHLA.pdf)
+
 ## Requirements Mapping:
 
 TrickHLA was developed and is maintained in compliance with NASA Software Development directives.  A mapping to those requirements can be found at:
